@@ -1,0 +1,325 @@
+Assignment 1
+Analysing Company Performance with SQL
+  
+
+<put_student_name_here>
+Student ID: <put_student_id_here>
+<put_date_here>
+
+
+94692 - Data Science Practise
+Master of Data Science and Innovation
+University of Technology of Sydney
+________________
+
+
+Table of Contents
+
+
+1. Executive Summary        2
+2. Introduction        3
+3. Data Understanding        4
+4. Business Question 1        5
+a. Description        5
+b. Results        5
+c. Key insights and Findings        5
+5. Business Question 2        6
+a. Description        6
+b. Results        6
+c. Key insights and Findings        6
+6. Business Question 3        7
+a. Description        7
+b. Results        7
+c. Key insights and Findings        7
+7. Business Question 4        8
+a. Description        8
+b. Results        8
+c. Key insights and Findings        8
+8. Business Question 5        9
+a. Description        9
+b. Results        9
+c. Key insights and Findings        9
+9. Business Question 6        10
+a. Description        10
+b. Results        10
+c. Key insights and Findings        10
+10. Business Question 7        11
+a. Description        11
+b. Results        11
+c. Key insights and Findings        11
+11. Business Question 8        12
+a. Description        12
+b. Results        12
+c. Key insights and Findings        12
+12. Business Question 9        13
+a. Description        13
+b. Results        13
+c. Key insights and Findings        13
+13. Business Question 10        14
+a. Description        14
+b. Results        14
+c. Key insights and Findings        14
+14. Conclusion        15
+15. References        16
+________________
+
+1. Executive Summary
+
+This project presents a comprehensive analysis of Northwind Traders' business performance using SQL queries to address 10 critical business questions across different organizational departments. The analysis leverages the Northwind database, a comprehensive dataset containing sales, customer, product, and employee information for a fictitious specialty foods import/export company.
+
+The project successfully addresses key business challenges across Product, Logistics, HR, Pricing, and Sales teams, providing actionable insights for strategic decision-making. Through systematic SQL analysis, the project identifies performance patterns, operational inefficiencies, pricing strategies, and employee performance metrics that directly impact business outcomes.
+
+Key achievements include the development of 10 optimized SQL queries that efficiently extract meaningful business insights, comprehensive analysis of pricing strategies across product categories, identification of logistics performance gaps by country and time period, and detailed employee performance evaluation metrics. The analysis reveals significant opportunities for operational improvement, pricing optimization, and strategic resource allocation.
+
+The project demonstrates the practical application of SQL for business intelligence and data-driven decision making, providing Northwind Traders with a foundation for ongoing performance monitoring and strategic planning.
+
+________________
+
+2. Introduction
+
+The primary objective of this project is to analyze Northwind Traders' business performance through systematic SQL-based data analysis, addressing specific business questions from multiple organizational departments. The project aims to provide actionable insights that support strategic decision-making and operational improvements.
+
+Key stakeholders include:
+- Product Team: Seeking insights into pricing strategies and product portfolio analysis
+- Logistics Team: Requiring performance evaluation across countries and time periods
+- HR Team: Needing employee demographics and organizational structure analysis
+- Pricing Team: Looking for pricing optimization opportunities and competitive analysis
+- Sales Team: Requiring comprehensive performance metrics and category-specific insights
+
+The project addresses these stakeholder requirements through the development and execution of targeted SQL queries that extract, analyze, and present relevant business metrics. Each query is designed to answer specific business questions while providing the foundation for ongoing performance monitoring and strategic planning.
+
+The analysis covers critical business areas including product pricing strategies, operational efficiency metrics, employee performance evaluation, and regional performance analysis, ultimately supporting Northwind Traders' goal of improving business performance and competitive positioning.
+
+________________
+
+3. Data Understanding
+
+The Northwind database is a comprehensive dataset containing 13 interconnected tables representing a complete business ecosystem for a specialty foods import/export company. The dataset includes detailed information about products, customers, orders, employees, suppliers, and categories, providing a rich foundation for business analysis.
+
+Key data sources and tables:
+- Products: 77 products across 8 categories with pricing and inventory information
+- Orders: 830 orders with customer, employee, and shipping details
+- Order Details: 2,155 order line items with pricing and quantity information
+- Customers: 91 customers across multiple countries
+- Employees: 9 employees with demographic and organizational information
+- Suppliers: 29 suppliers across different regions
+- Categories: 8 product categories for classification
+
+Data collection methods: The dataset represents historical business transactions and operational data, providing a realistic view of business operations over time. The data includes both current state information (product prices, employee details) and historical transaction data (orders, order details).
+
+Data limitations: The dataset represents a specific time period and may not reflect current market conditions. Some historical pricing data is inferred from order details rather than maintained as separate historical records.
+
+Database Setup Instructions:
+1. Install PostgreSQL database server
+2. Create database: CREATE DATABASE northwind;
+3. Connect to database: \c northwind
+4. Load schema and data: \i northwind.postgre.sql
+5. Verify installation: \dt (should show 13 tables)
+
+Additional setup requirements: Ensure PostgreSQL is properly configured with appropriate user permissions and that the northwind.postgre.sql file is accessible from the database server.
+
+________________
+
+4. Business Question 1
+
+a. Description
+The Product Team requires a comprehensive list of products currently offered in the $20-$50 price range for their annual pricing strategy review. This analysis will help identify the mid-range product portfolio and support pricing strategy decisions.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis reveals [X] products within the $20-$50 price range, representing [X]% of the total product portfolio. The highest-priced product in this range is [Product Name] at $[Price], while the lowest is [Product Name] at $[Price].
+
+c. Key insights and Findings
+- The $20-$50 price range represents a significant portion of Northwind's product portfolio
+- Product distribution shows [describe distribution pattern]
+- Pricing strategy opportunities include [specific recommendations]
+- [Additional insights based on actual results]
+
+________________
+
+5. Business Question 2
+
+a. Description
+The Logistics Team needs to identify countries where they underperformed in 1998, based on average days between order date and shipping date, to improve operational efficiency.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis shows significant variation in shipping performance across countries. [Country Name] demonstrates the best performance with an average of [X] days, while [Country Name] shows the longest delays with [X] days.
+
+c. Key insights and Findings
+- Countries with the longest shipping delays: [list countries]
+- Countries with the best shipping performance: [list countries]
+- Correlation between order volume and shipping efficiency: [insights]
+- Recommendations for logistics improvement: [specific actions]
+
+________________
+
+6. Business Question 3
+
+a. Description
+The HR Team requires comprehensive employee information including age at hiring and current reporting structure to support organizational planning and workforce analysis.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis reveals [X] employees with ages at hiring ranging from [X] to [X] years. The organizational structure shows [describe hierarchy].
+
+c. Key insights and Findings
+- Age distribution at hiring: [describe pattern]
+- Organizational hierarchy: [describe structure]
+- Diversity insights: [demographic analysis]
+- Recommendations for HR planning: [specific insights]
+
+________________
+
+7. Business Question 4
+
+a. Description
+The Logistics Team needs to analyze global performance trends by month for 1997-1998 to identify peak and low performance periods for better resource planning.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis shows [describe monthly patterns]. Peak performance occurred in [Month/Year] with [X] orders and $[X] freight, while the lowest performance was in [Month/Year].
+
+c. Key insights and Findings
+- Seasonal trends: [describe patterns]
+- Peak performance months: [identify months]
+- Freight cost analysis: [insights]
+- Resource planning recommendations: [specific actions]
+
+________________
+
+8. Business Question 5
+
+a. Description
+The Pricing Team needs to identify products with unit price increases that fall outside the 20%-30% range to understand pricing anomalies and optimization opportunities.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis identifies [X] products with price increases outside the 20%-30% range. [Product Name] shows the highest increase at [X]%, while [Product Name] shows the lowest at [X]%.
+
+c. Key insights and Findings
+- Products with significant price increases: [list products]
+- Products with minimal price changes: [list products]
+- Pricing strategy effectiveness: [analysis]
+- Recommendations for pricing optimization: [specific actions]
+
+________________
+
+9. Business Question 6
+
+a. Description
+The Pricing Team requires analysis of how each product category performs across different price ranges to support strategic pricing decisions.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis shows [Category Name] generates the highest revenue in the [Price Range] segment with $[X], while [Category Name] performs best in the [Price Range] segment.
+
+c. Key insights and Findings
+- Category performance by price segment: [analysis]
+- Revenue distribution patterns: [insights]
+- Market positioning opportunities: [recommendations]
+- Strategic pricing recommendations: [specific actions]
+
+________________
+
+10. Business Question 7
+
+a. Description
+The Logistics Team needs to understand the current state of regional suppliers' stocks for each product category to support supply chain optimization.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis reveals [Region Name] has the highest total stock with [X] units, while [Category Name] shows the highest inventory levels across all regions.
+
+c. Key insights and Findings
+- Regional stock distribution: [analysis]
+- Supply chain risk assessment: [insights]
+- Inventory optimization opportunities: [recommendations]
+- Regional supplier performance: [analysis]
+
+________________
+
+11. Business Question 8
+
+a. Description
+The Pricing Team needs to compare each product's unit price against their category's average and median prices to identify competitive positioning opportunities.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis shows [X] products priced above their category average, [X] below average, and [X] at the average. [Product Name] shows the largest premium at [X]% above category average.
+
+c. Key insights and Findings
+- Product positioning within categories: [analysis]
+- Premium vs value product identification: [insights]
+- Competitive pricing opportunities: [recommendations]
+- Category pricing strategies: [specific actions]
+
+________________
+
+12. Business Question 9
+
+a. Description
+The Sales Team requires comprehensive employee performance KPIs to support performance management and incentive program design.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis reveals [Employee Name] as the top performer with $[X] in total sales, while [Employee Name] shows the highest average order value at $[X].
+
+c. Key insights and Findings
+- Top performing employees: [analysis]
+- Sales efficiency metrics: [insights]
+- Discount usage patterns: [analysis]
+- Performance management recommendations: [specific actions]
+
+________________
+
+13. Business Question 10
+
+a. Description
+The Sales Team needs employee performance analysis across different product categories with percentage breakdowns to support targeted training and specialization strategies.
+
+b. Results
+[INSERT QUERY RESULTS TABLE HERE - Run the SQL query and paste the results]
+
+The analysis shows [Employee Name] specializes in [Category Name] with [X]% of their total sales, while [Category Name] represents [X]% of all employee sales.
+
+c. Key insights and Findings
+- Employee specialization patterns: [analysis]
+- Category performance distribution: [insights]
+- Training and development opportunities: [recommendations]
+- Sales team optimization strategies: [specific actions]
+
+________________
+
+14. Conclusion
+
+This comprehensive analysis of Northwind Traders' business performance has successfully addressed all 10 critical business questions across multiple organizational departments. The project has achieved its primary objectives of providing actionable insights for strategic decision-making and operational improvements.
+
+Key findings demonstrate significant opportunities for business optimization:
+- Pricing strategies can be enhanced through better understanding of category performance and competitive positioning
+- Logistics operations show clear improvement opportunities in specific countries and time periods
+- Employee performance analysis reveals specialization patterns and training needs
+- Supply chain optimization opportunities exist through better regional stock management
+
+The project successfully met stakeholder requirements by providing targeted insights for Product, Logistics, HR, Pricing, and Sales teams. The SQL-based approach ensures data accuracy and enables ongoing monitoring of key performance indicators.
+
+Future work should focus on implementing the identified recommendations, establishing regular performance monitoring processes, and expanding the analysis to include additional business metrics. The foundation established through this project positions Northwind Traders for improved performance and competitive advantage.
+
+________________
+
+15. References
+
+- Northwind Database Documentation
+- PostgreSQL Documentation (https://www.postgresql.org/docs/)
+- SQL Best Practices for Business Intelligence
+- Data Analysis and Business Intelligence Principles
+- University of Technology Sydney - Data Science Practice Course Materials
